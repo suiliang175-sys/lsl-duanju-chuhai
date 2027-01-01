@@ -1,0 +1,4 @@
+interface:
+  display_name: "映潮 · 海外短剧工作台"
+  short_description: "从授权短剧选段到英文配音、原声精剪、分渠道审片和收益核对"
+  default_prompt: "用 $lsl-duanju-chuhai 检查本地短剧队列，为指定集制作英文解说和原声精剪审片版。"
