@@ -1,0 +1,132 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>映潮 · 海外短剧工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#182721;font:14px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;--gr:#106451;--line:#dfe4dc;--mut:#63736e}button,a,input,select,textarea{font:inherit}button,a{cursor:pointer;text-decoration:none;transition:.15s;color:inherit}button,.btn{display:inline-block;padding:8px 14px;background:white;border:1px solid #d7dfd8;border-radius:9px;font-weight:600;white-space:nowrap}button:hover,.btn:hover{filter:brightness(.96);border-color:#679b8e}button:disabled{opacity:.5;cursor:default}.solid{background:var(--gr);color:#fff;border-color:var(--gr)}.hot{background:#bffa95;border:0;color:#153d31}.plain{border:0;background:none;color:var(--gr);padding:6px 9px}header{background:#112f29;color:#f2f6f1}main,.wrap{width:min(1440px,94vw);margin:auto}.row,.wrap,.tools,.stat,.title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.wrap{height:72px;gap:26px}.logo{display:flex;gap:11px;align-items:center;font-size:19px;font-weight:700;letter-spacing:1px}.mark{width:32px;height:30px;background:#bffa95;clip-path:polygon(0 0,27% 0,27% 64%,55% 0,100% 0,100% 100%,72% 100%,72% 34%,45% 100%,0 100%)}.fill{flex:1}header button{background:none;color:#bad1c7;border:0;font-weight:500;border-radius:0;padding:23px 8px}header button.on{box-shadow:inset 0 -3px #bffa95;color:#fff}header a{color:#cfdfd8;font-size:13px}.led{font-size:12px;color:#bffa95;border:1px solid #4e695f;border-radius:20px;padding:4px 12px}.title{margin:27px 0 20px}h1,h2,h3,p{margin:0}h1{font-size:27px;letter-spacing:-.7px}h2{font-size:18px}h3{font-size:15px}small,.mut,.note{color:var(--mut);font-size:12px}.stat{background:white;padding:21px 0;border:1px solid var(--line);border-radius:15px;gap:0;margin-bottom:20px}.stat>div{flex:1;border-right:1px solid var(--line);padding:0 26px}.stat>div:last-child{border:0}.stat b{font:600 28px/1.45 "Segoe UI",sans-serif;display:block;letter-spacing:-1px;font-variant-numeric:tabular-nums}.stat span{color:var(--mut);font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:20px;align-items:start}.card,dialog{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}.tools{padding:19px 20px;gap:8px}.tools input{max-width:180px}.scroller{overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}th,td{padding:16px 15px;border-top:1px solid #edf0ea}th{color:var(--mut);font-size:12px;font-weight:500;background:#f8faf6;padding:10px 15px;white-space:nowrap}td:first-child,th:first-child{padding-left:21px}td b{font-size:14px;display:block;line-height:1.45;max-width:335px}td button{font-size:12px;padding:6px 10px}.badge{display:inline-block;background:#fff3d9;color:#885d14;border-radius:6px;padding:3px 8px;font-size:12px}.ok{color:#13684b;background:#e4f7e9}.error{color:#b13529;overflow-wrap:anywhere}.foot{padding:15px 20px;border-top:1px solid var(--line)}aside .card{padding:19px;margin-bottom:16px}.feature{background:linear-gradient(140deg,#164c43,#112f29);color:white;border-radius:15px;padding:21px;margin-bottom:16px}.feature small{color:#a3cfc0}.feature p{color:#cee3da;font-size:13px;margin:8px 0 16px}.feature .hot{width:100%}.rail{display:block;padding:11px 0;border-bottom:1px solid var(--line);color:var(--gr);font-size:13px}.rail:last-child{border:none;padding-bottom:0}.rail span{float:right}.demo{width:72px;height:108px;object-fit:cover;border-radius:7px;cursor:pointer}label{display:block;font-size:13px;font-weight:600;margin-bottom:12px}input,textarea,select{padding:8px 10px;border:1px solid #d4ddd7;border-radius:8px;color:#23342d;background:#fff;max-width:100%;font-weight:400;outline-color:#319075}label input:not([type=checkbox]),label textarea,label select{width:100%;margin-top:4px}input[type=checkbox]{accent-color:var(--gr);vertical-align:middle}textarea{resize:vertical;line-height:1.55;font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.note{padding:12px 15px;background:#f1f6f1;border-radius:9px;margin:12px 0;white-space:pre-line;overflow-wrap:anywhere}dialog{width:min(720px,96vw);max-height:92vh;overflow:auto;color:inherit;padding:24px;box-shadow:0 24px 90px #091c2533}dialog::backdrop{background:#10252280;backdrop-filter:blur(3px)}dialog h2{margin-bottom:12px}dialog form{margin:0}.close{float:right;border:0;padding:0 8px;font-size:20px}.dialogfoot{position:sticky;bottom:-24px;padding:14px 0;background:white;border-top:1px solid var(--line);margin-top:14px}#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#163e35;color:white;padding:12px 22px;border-radius:10px;box-shadow:0 6px 22px #0002;z-index:9}#toast:empty,#err:empty{display:none}#err{background:#fff1e9;color:#a53c25;padding:10px;position:sticky;top:0;z-index:2}video{background:#111;width:100%;max-height:62vh;border-radius:10px}.padded{padding:21px}.mono{font-family:Consolas,monospace;color:#71877e;font-size:12px}.right{text-align:right}.profit{color:var(--gr)}.tiny{font-size:12px}.money{font-variant-numeric:tabular-nums;white-space:nowrap}.how{padding:21px 24px;margin-bottom:14px}.how p{margin:8px 0;color:#495d55}.how a{color:#06765d;text-decoration:underline}.how h2{color:#114636}.check{display:inline-flex;gap:6px;align-items:center;margin:4px 8px 4px 0}footer{padding:20px 0 40px;color:#728078;font-size:12px}
+@media(max-width:1060px){.layout{grid-template-columns:1fr}aside{display:grid;grid-template-columns:1fr 1fr;gap:12px}.wrap{gap:12px}.stat>div{padding:0 14px}}@media(max-width:720px){.wrap{height:auto;gap:6px}.wrap a,.led{display:none}.logo{font-size:15px}header button{font-size:13px}.grid,aside{grid-template-columns:1fr}.stat>div{min-width:32%;padding:8px 12px}.stat b{font-size:21px}td{min-width:88px;padding:12px 8px}td:first-child{min-width:210px}.stat{padding:8px 0}.title{margin:16px 0}h1{font-size:21px}}
+@media(max-width:720px){
+main,.wrap{width:93vw}.wrap{justify-content:space-between}.wrap .fill{display:none}
+.layout{display:block}.layout>section{margin-bottom:15px}.layout table,.layout tbody{display:block}
+.layout thead{display:none}.layout tbody tr{display:grid;grid-template-columns:1fr 1fr auto;border-top:1px solid var(--line);padding:13px 16px;align-items:center;gap:4px}
+.layout td,.layout td:first-child{display:block;min-width:0;padding:0;border:0}
+.layout td:first-child{grid-column:1/3}.layout td:nth-child(2),.layout td:nth-child(3){grid-row:2;color:#536960;font-size:12px}
+.layout td:nth-child(2):before{content:"分佣 "}.layout td:nth-child(3):before{content:"素材 "}
+.layout td:nth-child(4){grid-row:3;grid-column:1/4}.layout td:nth-child(4) br{display:none}.layout td:nth-child(4) small{padding-left:7px}
+.layout td:last-child{grid-row:1/3;grid-column:3}.layout td:last-child .row{flex-direction:column}
+.tools{padding:14px}.tools h2{width:100%}.tools .fill{display:none}.tools input{flex:1;min-width:0}.stat b{font-size:20px}dialog{padding:16px}.dialogfoot{bottom:-16px}
+}
+</style></head><body>
+<header><div class="wrap"><div class="logo"><i class="mark"></i>映潮 <small style="color:#bed0c9">海外短剧</small></div><button id="nav0" onclick="page(0)">制作队列</button><button id="nav1" onclick="page(1)">收益账本</button><button id="nav2" onclick="page(2)">操作指南</button><div class="fill"></div><a target="_blank" rel="noopener" href="https://haiwai.yd126.com/h5/next/abroad/home">王牌智媒 ↗</a><span class="led" id="led">正在连接</span></div></header>
+<main id="main">正在读取本地任务…</main><dialog id="dlg"><button class="close" onclick="closeD()">×</button><div id="err"></div><div id="box"></div></dialog><div id="toast"></div>
+<script>
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x])),money=n=>'¥'+(n/100).toFixed(2),ch=['YouTube Shorts','Facebook Reels','Instagram Reels'],income='https://haiwai.yd126.com/h5/next/abroad/income';
+let D,P=0,tm,q='',sort='default',last='',current;
+function notify(s){if($('dlg').open){$('err').innerText=s;return}$('toast').innerText=s;clearTimeout(tm);tm=setTimeout(()=>$('toast').innerText='',4800)}
+function modal(s){$('err').innerText='';$('box').innerHTML=s;if(!$('dlg').open)$('dlg').showModal();$('dlg').scrollTop=0}
+function closeD(){$('dlg').close();$('box').innerHTML=''}
+$('dlg').onclose=()=>{if(!$('dlg').open)$('box').innerHTML=''}
+async function refresh(force=false){try{let r=await fetch('/state'),v=await r.text();if(!r.ok)throw Error(v);if(v===last&&!force)return;D=JSON.parse(v);last=v;draw()}catch(e){$('led').innerText='连接异常';notify('请检查本地服务 · '+e.message);last=''}}
+async function act(op,data={},close=false){try{let r=await fetch('/act',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,...data})}),x=await r.json();if(x.error)throw Error(x.error);if(close)closeD();notify(x.msg);await refresh(true);return true}catch(e){notify(e.message);return false}}
+function page(n){P=n;draw()}
+function openF(kind,id){act('open',{kind,id})}
+function file(t,s){return '/file/'+t.id+'/'+t.fp+'/'+s}
+function get(i){return D.tasks.find(t=>t.id===i)}
+function real(){return D.tasks.filter(t=>t.id!=='demo')}
+function stats(a){return '<div class="stat">'+a.map(([k,v])=>'<div><span>'+k+'</span><b>'+v+'</b></div>').join('')+'</div>'}
+function nav(){return '<div class="fill"></div>'}
+function draw(){
+[0,1,2].forEach(i=>$('nav'+i).className=P===i?'on':'')
+$('led').innerText='● 本地运行  /  '+(D.gpu?'NVENC':'CPU')+'  /  0 API'
+let ts=real(),num=ts.filter(t=>!t.issues.length&&!t.ready&&t.enabled&&!t.post&&!t.status.startsWith('⏳')).length,d=get('demo'),s=D.stats
+if(P===1){ledger();return}if(P===2){guide();return}
+$('main').innerHTML='<div class="title"><div><h1>制作队列</h1><small>英语短剧 · 本地批处理 · 人工审片后发布</small></div>'+nav()+'<button onclick="openF(\'base\')">打开素材目录</button><button onclick="imp(false)">＋ 导入任务</button><button class="solid" onclick="act(\'batch\')">▶ 批量生成 · '+num+'</button></div>'+
+stats([['剪辑任务',ts.length],['待补资料',ts.filter(t=>t.issues.length).length],['制作中',ts.filter(t=>t.status.startsWith('⏳')).length],['已出片 / 版本',ts.filter(t=>t.ready).length+' 项 · '+ts.reduce((n,t)=>n+t.versions.filter(v=>v.ready).length,0)+' 版'],['结算减成本',money(s.net)]])+
+'<div class="layout"><section class="card"><div class="tools"><h2>剧目清单</h2>'+nav()+'<input placeholder="搜索剧名或剧场" value="'+esc(q)+'" oninput="q=this.value;table()"><select id="sort" onchange="sort=this.value;table()"><option value="default">就绪优先</option><option value="net">净额优先</option><option value="rate">分佣比例优先</option></select></div><div class="scroller"><table><thead><tr><th>任务 / 剧场</th><th>分佣</th><th>素材</th><th>状态与缺项</th><th>操作</th></tr></thead><tbody id="tb"></tbody></table></div><div class="foot mut">素材入口　'+esc(D.path)+'　 ·　'+D.unmatched+' 个文件未匹配　<button class="plain" onclick="refresh(true)">重新扫描</button><button class="plain" onclick="openF(\'output\')">全部成片 ↗</button></div></section><aside>'+
+'<div class="feature"><small>01　/　LOCAL QUEUE</small><h2 style="margin-top:6px">自动制作　'+(D.auto?'已开启':'已暂停')+'</h2><p>开启后每 25 秒扫描一次。只处理资料齐全、未发布且素材稳定的任务。每个版本只生成一次。</p><button class="hot" onclick="act(\'auto\',{active:!D.auto})">'+(D.auto?'暂停自动入队':'开启自动入队')+'</button></div>'+
+(d.ready?'<section class="card row"><img class="demo" src="'+file(d,'cover.jpg')+'" onclick="preview(\'demo\')"><div><small>独立演示 · '+d.seconds+' 秒</small><h3>The Last Call</h3><button class="plain" style="padding-left:0" onclick="preview(\'demo\')">▶ 查看本机样片</button></div></section>':'')+
+'<section class="card"><h3>发布与核对</h3>'+rail('YouTube Studio','https://studio.youtube.com/')+rail('Meta Business Suite','https://business.facebook.com/')+rail('核对王牌智媒收益',income)+'<button class="plain" style="padding-left:0" onclick="page(2)">查看操作指南 →</button></section></aside></div><footer>分佣比例来自任务页快照，以最新任务细则为准。样片和预估佣金均不计入结算。</footer>'
+$('sort').value=sort;table()
+}
+function rail(s,u){return '<a class="rail" href="'+u+'" target="_blank" rel="noopener">'+s+'<span>↗</span></a>'}
+function table(){
+let keys=t=>sort==='net'?t.profit.net:sort==='rate'?t.rate:t.post?-1:t.ready?2:t.issues.length?0:3
+$('tb').innerHTML=real().filter(t=>(t.title+t.app).toLowerCase().includes(q.toLowerCase())).sort((a,b)=>keys(b)-keys(a)).map(t=>{
+let i="'"+t.id+"'",st=t.status?'<span class="'+(t.status.startsWith('失败')?'error':'')+'">'+esc(t.status)+'</span>':'<span class="badge '+(t.issues.length?'':'ok')+'">'+(t.post?'已登记发布':t.ready?'待审片 · '+t.versions.length+' 版':t.issues.length?'待补资料':'可以制作')+'</span>'
+return '<tr><td><b>'+esc(t.title+(t.episode?' · 第 '+t.episode+' 集':''))+'</b><small>'+esc(t.app)+' · '+esc(t.voiceLabel||t.route)+(t.enabled?'':' · 暂停')+'</small></td><td>'+t.rate+'%</td><td>'+t.count+' 个</td><td>'+st+'<br><small>'+esc(t.issues.join('、')||t.channels.map(x=>x.split(' ')[0]).join(' / '))+'</small></td><td><div class="row"><button onclick="edit('+i+')">配置</button>'+(t.ready?'<button class="solid" onclick="preview('+i+')">审片</button>':!t.issues.length?'<button onclick="act(\'render\',{id:'+i+'})">制作</button>':'')+'</div></td></tr>'}).join('')||'<tr><td colspan="5">没有匹配的任务</td></tr>'
+}
+function field(k,n,v='',attr=''){return '<label>'+n+'<input name="'+k+'" value="'+esc(v)+'" '+attr+'></label>'}
+function soundPanel(t){
+ const opt=(key,title,value,items)=>'<label class="fill">'+title+'<select name="'+key+'">'+Object.entries(items).map(([v,n])=>'<option value="'+v+'" '+(String(value)===v?'selected':'')+'>'+n+'</option>').join('')+'</select></label>'
+ return '<div class="note"><b>声音工作室 · 本机英文配音</b><div class="row">'+opt('sound','声音模式',t.sound||'hybrid',{hybrid:'原剧对白 ＋ 解说',original:'原声精剪 · 无旁白',neural:'纯解说 · 全部朗读'})+opt('speaker','解说音色',t.speaker,{'af_heart+af_bella':'柔和女声','am_michael+am_fenrir':'沉稳男声',af_heart:'明亮女声',am_michael:'叙事男声',af_sarah:'清晰女声',auto:'按集轮换 · 三种声音'})+'</div><div class="row">'+opt('bed','解说时的环境音',t.bed??1,{0:'静音',1:'轻微',2:'明显'})+field('pace','语速 · 1 为正常',t.pace||1.01,'type="number" min="0.85" max="1.18" step="0.005" style="max-width:115px"')+'</div><div class="row"><button type="button" onclick="sampleVoice()">试听音色</button><audio id="voiceDemo" controls preload="none" style="width:235px;height:34px"></audio></div><small>按集轮换使用柔和女声、沉稳男声和清晰女声，每三集打乱一次。选轮换时本集使用 '+['柔和女声','沉稳男声','明亮女声','叙事男声','清晰女声'][t.autoIndex||0]+'。试听为统一例句。改稿后点保存并制作。</small><p>每行一句。<b>[30.04-32.91] 原台词</b> 保留对应画面和原声，<b>@42.6 英文解说</b> 指定画面起点。时间均为首个素材的秒数。纯解说会朗读台词并关闭原声。按集导入时使用指定集。原声精剪优先使用各渠道的原声稿，留空时仅保留方括号标注的完整片段。可单独写一行 ! 英文短评，显示在片中上方。无旁白时不使用音色、语速、环境音设置。</p></div>'
+}
+function sampleVoice(){
+ const form=$('form').elements,a=$('voiceDemo')
+ a.src='/voice'+(form.speaker.value==='auto'?get(current).autoIndex:form.speaker.selectedIndex)+'.wav'
+ a.defaultPlaybackRate=a.playbackRate=Math.min(1.18,Math.max(.85,Number(form.pace.value)||1.01))/1.01
+ a.play().catch(()=>notify('试听失败，请检查本地服务'))
+}
+function edit(id){
+let t=get(id);current=id
+modal('<h2>'+esc(t.title+(t.episode?' · 第 '+t.episode+' 集':''))+'</h2><small>'+esc(t.app)+'　·　'+esc(t.rate)+'%　·　'+t.count+' 个匹配视频</small><form id="form" onsubmit="return false"><div class="note">请从任务详情核实剧场、可用渠道、地区、期限和是否需要开白。仅在获准后填写授权记录。每次更换素材、剧目或渠道都要复核。</div><div class="row">'+ch.map(c=>'<label class="check"><input type="checkbox" name="channels" value="'+c+'" '+(t.channels.includes(c)?'checked':'')+'>'+c+'</label>').join('')+'</div>'+
+soundPanel(t)+'<label>推广方式<select name="route"><option>口令</option><option '+(t.route==='主页链接'?'selected':'')+'>主页链接</option></select></label>'+routeFields(t)+
+field('rights','已核实的授权范围及凭据位置',t.rights,'placeholder="渠道、地区、到期日、开白结果及授权凭据位置"')+
+'<div class="row"><div class="fill">'+field('source','素材目录或单文件名 · 留空按剧名匹配',t.source,'list="dirs" placeholder="自动匹配"')+'<datalist id="dirs">'+D.folders.map(s=>'<option value="'+esc(s)+'">').join('')+'</datalist></div><button type="button" onclick="openF(\'source\',current)">打开已存目录</button></div>'+
+field('hook','通用英文开场标题',t.hook,'maxlength="65"')+'<label>通用英文脚本 · 渠道专稿优先，片尾引导显示在画面上<textarea name="script" rows="7">'+esc(t.script)+'</textarea></label><small>预置文案是基于剧名的评论初稿。核对原片后再用，口令模式请检查画面及字幕不露剧名。</small>'+
+field('note','备注 / 授权原文链接',t.note)+field('post','已发布作品地址 · 登记后停止自动入队',t.post)+'<label><input type="checkbox" name="enabled" '+(t.enabled?'checked':'')+'> 参与批处理</label><div class="row dialogfoot"><button type="button" onclick="navigator.clipboard.writeText(get(current).title);notify(\'已复制剧名\')">复制剧名</button><a href="https://haiwai.yd126.com/h5/next/abroad/home" target="_blank" rel="noopener">任务中心 ↗</a>'+nav()+'<button onclick="saveT(false)" type="button">保存</button><button class="solid" type="button" onclick="saveT(true)">保存并制作</button></div></form>')
+}
+
+function decodeRoute(i){
+ const raw=$('clip'+i).value, f=$('form').elements;
+ const links=Array.from(new Set(raw.match(/https:\/\/abroad\.yd126\.com\/ab_short\/[\w-]+\/[\w-]+/g)||[]))
+ const code=raw.match(/(?:推广口令\s*[:：]?\s*|look up\s*["“'])([A-Za-z0-9_-]{4,30})/i)
+ if(!code&&!links.length)return notify('未识别口令或推广链接，请核对复制内容')
+ if(code)f['code'+i].value=code[1]
+ if(links.length)f['link'+i].value=links[0]
+ if(links.length===2)f['url'+i].value=links[1]
+ notify('已提取 '+ch[i]+' 推广信息，保存前请核对剧名和对应渠道。')
+}
+function routeFields(t){
+ return '<p class="mut">逐一切换任务页上的渠道，分别粘贴本账号的口令和链接。每个选中渠道单独出片。展开下方渠道可以编辑专稿。</p>'+ch.map((c,i)=>{
+ let v=t.tracking?.[c]||(!t.tracking&&t.channels[0]===c?t:{})
+ return '<details style="padding:9px 0;border-bottom:1px solid #e4ebe6" '+(t.channels[0]===c?'open':'')+'><summary style="cursor:pointer;margin-bottom:6px"><b>'+c+'</b>　'+esc(v.code||'未填口令')+(v.editScript?' · 镜头已编排':'')+'</summary>'+
+ '<div class="row"><textarea class="fill" id="clip'+i+'" rows="2" placeholder="可粘贴该渠道的推广文案或整段详情"></textarea><button type="button" onclick="decodeRoute('+i+')">提取口令</button></div>'+field('code'+i,'专属口令',v.code,'placeholder="保留前导零"')+
+ field('url'+i,'APP 主页推广链接',v.url,'placeholder="https://"')+field('link'+i,'短剧直达链接',v.link,'placeholder="https://"')+
+ field('hook'+i,'渠道专用标题 · 留空沿用通用标题',v.editScript?v.hook:t.tracking?.[c]?.hook,'maxlength="65"')+
+ '<label>渠道专用解说 · 留空沿用通用文案<textarea rows="5" name="script'+i+'">'+esc(t.tracking?.[c]?.script||'')+'</textarea></label><label>原声精剪专稿 · 仅在无旁白时使用<textarea rows="4" name="original_script'+i+'">'+esc(v.original_script||'')+'</textarea></label></details>'
+ }).join('')+'<div style="height:12px"></div>'
+}
+async function saveT(make){
+ let fd=new FormData($('form')),id=current,tracking={}
+ ch.forEach((c,i)=>{tracking[c]=Object.fromEntries(['code','url','link','script','hook','original_script'].map(k=>[k,fd.get(k+i)]))})
+ let channels=fd.getAll('channels'),primary=tracking[channels[0]]||{};
+ if(await act('edit',{...Object.fromEntries(fd),id,tracking,code:primary.code||'',url:primary.url||'',channels,enabled:fd.has('enabled')},true)&&make){
+ if(get(id).issues.length)notify('还缺 '+get(id).issues.join('、'));else act('render',{id})}
+}
+document.addEventListener('play',e=>{document.querySelectorAll('audio,video').forEach(el=>{if(el!==e.target)el.pause()})},true)
+let playing
+function preview(id,j=0,ab=false){
+ let t=get(id),base=t.versions[j],v=ab&&base.alternate?base.alternate:base
+ ab=v!==base
+ const sound=ab?(t.sound==='original'?'hybrid':'original'):t.sound
+ current=id;playing=v
+ const mode=base.alternate?'<div class="row" style="margin-bottom:12px">'+['hybrid','original'].map(m=>'<button class="'+(m===sound?'solid':'')+'" onclick="preview(current,'+j+','+(m!==t.sound)+')">'+(m==='hybrid'?'原声 ＋ 解说':'原声精剪 · 无旁白')+'</button>').join('')+'</div>':''
+ const player=(name,s)=>'<small>'+s+'</small><audio style="width:100%;height:34px" controls preload="none" src="'+file(v,name+'.wav')+'"></audio>'
+ const tracks=sound?'<p><b>分轨试听</b> · '+({original:'原声精剪',hybrid:'对白与解说',neural:'纯解说'})[sound]+'</p>'+(sound==='original'?'':player('narration','英文解说'))+(sound==='neural'?'':player('dialogue','原片声音'))+rail('剪辑时间表',file(v,'timeline.json')):''
+
+ modal('<h2>'+esc(t.title+(t.episode?' · 第 '+t.episode+' 集':''))+'</h2><div class="row" style="margin-bottom:12px">'+(id==='demo'?'':t.versions.map((z,k)=>'<button class="'+(k===j?'solid':'')+'" onclick="preview(current,'+k+','+ab+')">'+esc(z.channels[0])+'</button>').join(''))+'</div>'+mode+'<div class="grid"><video controls playsinline preload="metadata" poster="'+file(v,'cover.jpg')+'" src="'+file(v,'video.mp4')+'"></video><div style="padding:12px"><b>'+v.seconds+' 秒 · '+v.engine+' · 720 × 1280</b><p class="note">'+(id==='demo'?'原创技术测试片，未关联真实推广任务。':'仅供审片 · 核实剧场开白、地区、期限及账号权限，核对剧情和该渠道的口令。请按平台要求披露商业合作和合成语音。已烧录英文字幕。')+'</p><button onclick="act(\'open\',{kind:\'result\',id:current,fp:playing.fp})">打开该版文件夹</button>'+rail('英文字幕 SRT',file(v,'captions.srt'))+tracks+rail('剪辑记录',file(v,'report.json'))+(id==='demo'?'':(ab?'<p>当前为对比版，请从该版文件夹查看成片。</p>':'<p style="margin-top:12px"><button onclick="openF(\'review\',current)">打开分渠道审片包</button></p>')+v.channels.map(c=>'<p style="margin-top:10px"><button onclick="copyCap('+ch.indexOf(c)+')">复制 '+c+' 文案</button></p>').join(''))+'</div></div>')
+}
+async function copyCap(n){let r=await fetch(file(playing,n+'.txt'));if(r.ok){let s=await r.text();await navigator.clipboard.writeText(s);notify('已复制文案')}}
+const tpl=['剧名,剧场,集号,比例,渠道,方式,口令,链接,授权范围,目录,标题,解说,声音模式,音色','日期,剧名,剧场,播放,点击,订单,预估,结算,成本']
+function imp(ledger){let a=+ledger;modal('<h2>批量导入'+(ledger?'收益':'任务')+'</h2><div class="note">'+(ledger?'按日期、剧名、剧场合并，每日每剧一行。金额单位为人民币元。空值保留原值，填 0 覆盖为零。结算只填后台已结算佣金，预估和充值金额不能代替结算。':'支持复制任务卡片文本中的英语充值分成任务，或用表头批量录入。仅剧名、剧场必填。比例填 57.6，渠道填 YouTube、Facebook 或 Instagram 中的一项。多渠道可使用素材根目录 _模板 中的分集任务导入 CSV，填写各渠道的独立口令。解说段落用 | 分隔。一集一行，集号 2 对应 02.mp4。声音模式可填原声加解说、无旁白或纯解说。音色默认轮换。同剧场同名同集更新非空字段，账本仍按剧汇总。')+'</div><label>选择 UTF-8 CSV 或 XLSX 首张表<input id="upload" type="file" accept=".csv,.xlsx,.txt,.tsv"></label><p><code>'+tpl[a]+'</code></p><button class="plain" onclick="navigator.clipboard.writeText(tpl['+a+'].replaceAll(\',\',\'\\t\'));notify(\'表头已复制\')">复制表头到表格</button><textarea style="width:100%" id="paste" rows="7" placeholder="或粘贴带表头的表格数据"></textarea><div class="row dialogfoot"><small>导入前自动备份上一版账本。文件优先于粘贴区。</small>'+nav()+'<button class="solid" onclick="sendImp('+a+')">确认导入</button></div>')}
+async function sendImp(a){let f=$('upload').files[0],data={text:$('paste').value};if(f){if(f.size>11000000)return notify('文件超过 11 MB');if(/xlsx$/i.test(f.name)){let r=new FileReader();data.xlsx=await new Promise((ok,fail)=>{r.onload=()=>ok(r.result.split(',')[1]);r.onerror=fail;r.readAsDataURL(f)})}else data.text=await f.text()}act(a?'ledger':'import',data,true)}
+function ledger(){let s=D.stats
+$('main').innerHTML='<div class="title"><h1>收益账本</h1>'+nav()+'<a class="btn" target="_blank" rel="noopener" href="'+income+'">核对后台 ↗</a><a class="btn" href="/export" download="映潮账本.csv">导出 CSV</a><button onclick="imp(true)">导入报表</button><button class="solid" onclick="record()">＋ 记一笔</button></div>'+
+stats([['已录订单',s.orders],['预估佣金',money(s.est)],['已结算佣金',money(s.actual)],['已录成本',money(s.cost)],['结算减成本',money(s.net)]])+
+'<section class="card"><div class="tools"><h2>每日明细</h2><small>最近 120 条 · 总计包含所有已录入记录 · '+s.open+' 条未填结算</small></div><div class="scroller"><table><thead><tr>'+['日期','剧名','播放','点击','订单','预估','结算','成本','净额',''].map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+D.rows.map((r,j)=>'<tr><td>'+esc(r.day)+'</td><td>'+esc(get(r.id).title)+'</td><td>'+r.views+'</td><td>'+r.clicks+'</td><td>'+r.orders+'</td><td>'+money(r.est)+'</td><td>'+(r.actual===null?'待结算':money(r.actual))+'</td><td>'+money(r.cost)+'</td><td>'+(r.actual===null?'—':money(r.actual-r.cost))+'</td><td><button onclick="record('+j+')">更新</button></td></tr>').join('')+'</tbody></table></div>'+(!D.rows.length?'<div class="padded">尚未导入真实账单。先到王牌智媒「我的收益」核对自推数据，再导入或手记每日佣金。</div>':'')+'</section><div class="note">结算减成本 = 已录入的已结算佣金 − 全部已录成本，含待结算项目的成本。预估不累加，不等同于提现到账。请另行核对实际到账、人工与其他费用。</div>'}
+function record(j){let r=D.rows[j]||{};modal('<h2>每日汇总 · 人民币</h2><form id="form" onsubmit="return false"><label>推广任务<select name="id" '+(r.id?'disabled':'')+'>'+real().filter((t,i,a)=>a.findIndex(x=>x.title===t.title&&x.app===t.app)===i).map(t=>'<option value="'+t.id+'" '+(r.id===t.id?'selected':'')+'>'+esc(t.app+' · '+t.title)+'</option>').join('')+'</select></label>'+field('日期','日期',r.day||D.today,'type="date" '+(r.id?'readonly':''))+'<div class="grid">'+['播放','点击','订单','预估','结算','成本'].map((k,i)=>{let v=r[['views','clicks','orders','est','actual','cost'][i]];return field(k,k,v==null?'':i<3?v:v/100,'type="number" step="any"')}).join('')+'</div><p class="note">同日同剧按录入字段覆盖，留空保留原值。未结算请留空。</p><button class="solid" onclick="saveR()" type="button">保存账目</button></form>')}
+function saveR(){let t=get($('form').elements.id.value);act('ledger',{rows:[{...Object.fromEntries(new FormData($('form'))),剧名:t.title,剧场:t.app}]},true)}
+function guide(){$('main').innerHTML='<div class="title"><h1>从首条短片到首笔结算</h1></div>'+
+'<div class="how card"><h2>01　领任务，确认归因</h2><p>到 <a target="_blank" href="https://haiwai.yd126.com/h5/next/abroad/home">任务中心</a> 搜索同名作品，核对当前分佣、地区、渠道、素材可用范围、剧场开白和有效期。复制本账号生成的专属口令或链接。主页链接模式要先确认观众能从主页打开对应入口。</p><p>在任务中心查看平台教程、开白流程和当前渠道要求。</p></div>'+
+'<div class="how card"><h2>02　放入素材，生成审片包</h2><p>将授权视频按集数命名放入 '+esc(D.path)+' 下的剧名文件夹，或在配置中选现有目录。支持 MP4、MOV、MKV、M4V、WEBM、AVI。每次取前 12 个文件，每个最多分析前 180 秒，按顺序和画面变化取片。保留原画比例。带时间标记的剧本从首个文件取画面，可穿插原剧对白和本机英文解说。</p><p>核对英文稿，每行一句。批量生成只制作合格任务，重复版本不会覆盖。旧文件保存在 _成片 下。自动模式需要本地服务运行，关闭网页不会结束服务。可在主页暂停。已登记发布地址的任务不再自动制作。</p></div>'+
+'<div class="how card"><h2>03　审片，发布一个版本</h2><p>检查画面与口播吻合、字幕无遮挡、未泄露口令任务剧名、没有敏感镜头和无授权元素。按要求标注商业合作与佣金关系。<a target="_blank" href="https://support.google.com/youtube/answer/13748639?hl=en">YouTube Shorts 评论及说明的网址不可点击</a>。先在一个渠道验证推广路径。不同渠道可能有不同口令。分渠道制作时，一条任务分别导出各渠道的影片与文案，按渠道存到 _待审片 文件夹。</p></div>'+
+'<div class="how card"><h2>04　按结算复盘</h2><p>记录发布网址和成本。到 <a target="_blank" href="'+income+'">收益后台</a> 按剧、日期核对预估与结算，按工作台表头导入。播放有量却没点击时检查引导，点击有量却没订单时先核对剧场和归因。先验证首笔结算及 APP 实际提现，确认扣除成本后有利润，再增加不同剧目和渠道。</p></div>'}
+refresh();setInterval(()=>{if(!$('dlg').open&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))refresh()},4500)
+</script></body></html>
